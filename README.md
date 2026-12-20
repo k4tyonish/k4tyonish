@@ -1,7 +1,15 @@
-## Hi there 👋
+<h1>Hi, I'm Mariia!</h1>
 
+<h2>Software Development Projects:</h2>
+
+- <b>Web Dev<b/>
+  - cybersecurity resource hub
+
+- <b>Python<b/>
+
+<h2>Currently working on...</h2>
 <!--
-**k4tyonish/k4tyonish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
