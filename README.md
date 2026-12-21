@@ -4,8 +4,8 @@
 
 - <b>Web Dev<b/>
   - cybersecurity resource hub
-
 - <b>Python<b/>
+  - nothing in particular
 
 <h2>✩ Currently working on...</h2>
 - my finals...
