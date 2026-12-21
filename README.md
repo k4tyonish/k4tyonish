@@ -8,8 +8,18 @@
 - <b>Python<b/>
 
 <h2>Currently working on...</h2>
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- my finals...
+
+<h2>Currently learning</h2>
+- python
+- web dev
+- data structures
+
+<h2>My interests/hobbies</h2>
+- drumming
+- playing video games
+- reading books/manga
+- learning new things
 
 Here are some ideas to get you started:
 
