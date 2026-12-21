@@ -8,14 +8,17 @@
   - nothing in particular
 
 <h2>✩ Currently working on...</h2>
+
 - my finals...
 
 <h2>✩ Currently learning</h2>
+
 - python
 - web dev
 - data structures
 
 <h2>♡ My interests/hobbies</h2>
+
 - drumming
 - playing video games
 - reading books/manga
