@@ -1,4 +1,4 @@
-<h1>＼＿ﾍ(ω・｀）Hi, I'm Mariia!</h1>
+<h1>＼＿ﾍ(ω・｀）Hi, I'm Mariia! ⏾</h1>
 
 <h2>Software Development Projects:</h2>
 
